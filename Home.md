@@ -126,3 +126,8 @@ WIFI:S:<SSID>;T:<WEP|WPA|blank>;P:<PASSWORD>;H:<true|false|blank>;;
 ```
 market://details?id=org.example.foo
 ```
+
+### GEO Location 
+```
+geo:-33.813404,151.169875
+```
