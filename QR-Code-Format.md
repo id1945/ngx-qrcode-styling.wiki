@@ -2,24 +2,22 @@
 ```
 BEGIN:VCARD
 VERSION:4.0
-N:Smith;John;H
-FN:John H Smith
+N:Duong;Dai;H
+FN:Dai H Duong
 TITLE:CEO
-ORG:Initech4363
-NICKNAME:Johnny
+ORG:Ural
+NICKNAME:DaiDH
 EMAIL;work;PREF:work@example.com
 EMAIL;home;PREF:home@example.com
 EMAIL;cell;PREF:cell@example.com
-TEL;work;VOICE;PREF:+1 (555) 555-5555
-TEL;home;VOICE;PREF:+1 (666) 666-6666
-TEL;cell;VOICE;PREF:+1 (777) 777-7777
-ADR;home;POSTAL;PARCEL;DOM;PREF:;Apt. 1;123 Main St.;New York;NY;10001;USA
+TEL;work;VOICE;PREF:+84 (845) 882-882
+ADR;home;POSTAL;PARCEL;DOM;PREF:;Bắc Từ Liêm;225 Hồ Tùng Mậu;Hà Nội;HN;10000;VN
 URL;homepage;PREF:https://mysite.com
 URL;work;PREF:https://google.com
-REV:2023-06-21T18:13:20.161Z
+REV:2023-06-21T18:19:05.016Z
 END:VCARD
 ```
-![tải xuống](https://github.com/id1945/ngx-qrcode-styling/assets/40824445/ceef9dec-9a47-4be3-944b-2637a2371193)
+![dai-duong](https://github.com/id1945/ngx-qrcode-styling/assets/40824445/a7e8acb2-c40b-410e-9491-b0645948b6c6)
 
 ### Email 
 
