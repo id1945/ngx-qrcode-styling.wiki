@@ -11,13 +11,14 @@ EMAIL;work;PREF:work@example.com
 EMAIL;home;PREF:home@example.com
 EMAIL;cell;PREF:cell@example.com
 TEL;work;VOICE;PREF:+84 (845) 882-882
-ADR;home;POSTAL;PARCEL;DOM;PREF:;Bắc Từ Liêm;225 Hồ Tùng Mậu;Hà Nội;HN;10000;VN
+ADR;home;POSTAL;PARCEL;DOM;PREF:;225 Hồ Tùng Mậu;Bắc Từ Liêm;Hà Nội;HN;10000;VN
 URL;homepage;PREF:https://mysite.com
 URL;work;PREF:https://google.com
-REV:2023-06-21T18:19:05.016Z
+REV:2023-06-21T18:20:54.728Z
 END:VCARD
 ```
-![dai-duong](https://github.com/id1945/ngx-qrcode-styling/assets/40824445/a7e8acb2-c40b-410e-9491-b0645948b6c6)
+
+![dai-duong (1)](https://github.com/id1945/ngx-qrcode-styling/assets/40824445/a86c3d2c-d932-49d4-a6bd-e25883302ea0)
 
 ### Email 
 
