@@ -66,7 +66,7 @@ END:VEVENT
 
 ### Wifi
 ```
-WIFI:T:WPA;S:mynetwork;P:mypass;;
+WIFI:S:<SSID>;T:<WEP|WPA|blank>;P:<PASSWORD>;H:<true|false|blank>;;
 ```
 <table role="table">
 <thead>
