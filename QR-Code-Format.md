@@ -18,7 +18,7 @@ REV:2023-06-21T18:20:54.728Z
 END:VCARD
 ```
 
-![dai-duong (1)](https://github.com/id1945/ngx-qrcode-styling/assets/40824445/a86c3d2c-d932-49d4-a6bd-e25883302ea0)
+![qrcode](https://github.com/id1945/ngx-qrcode-styling/assets/40824445/a86c3d2c-d932-49d4-a6bd-e25883302ea0)
 
 ### Email 
 
@@ -32,7 +32,7 @@ mailto:someone@yoursite.com?cc=someoneelse@theirsite.com,another@thatsite.com,me
 
 ### Telephone
 ```
-tel:+12125551212
+tel:+84845882882
 ```
 
 ### MECARD
@@ -60,20 +60,20 @@ END:VCARD
 ### SMS
 ```
 # Send an SMS/MMS to a number
-sms:+18005551212
+sms:+84845882882
 
 # Send an SMS/MMS to a number with pre-filled message.
-sms:+18005551212:This%20is%20my%20text%20message.
+sms:+84845882882:This%20is%20my%20text%20message.
 ```
 
 ### Facetime
 ```
 # FaceTime Video
-facetime:+18005551212
+facetime:+84845882882
 facetime:me@icloud.com
 
 # FaceTime Audio
-facetime-audio:+18005551212
+facetime-audio:+84845882882
 facetime-audio:me@icloud.com
 ```
 
