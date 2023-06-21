@@ -19,6 +19,7 @@ URL;work;PREF:https://google.com
 REV:2023-06-21T18:13:20.161Z
 END:VCARD
 ```
+![tải xuống](https://github.com/id1945/ngx-qrcode-styling/assets/40824445/ceef9dec-9a47-4be3-944b-2637a2371193)
 
 ### Email 
 
