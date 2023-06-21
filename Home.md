@@ -10,7 +10,6 @@ mailto:someone@yoursite.com?cc=someoneelse@theirsite.com,another@thatsite.com,me
 
 ### Telephone
 ```
-# NYC Directory assistance
 tel:+12125551212
 ```
 
@@ -69,6 +68,59 @@ END:VEVENT
 ```
 WIFI:T:WPA;S:mynetwork;P:mypass;;
 ```
+<table role="table">
+<thead>
+<tr>
+<th>Parameter</th>
+<th>Example</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T</td>
+<td><code>WPA</code></td>
+<td>Authentication type; can be <code>WEP</code> or <code>WPA</code> or <code>WPA2-EAP</code>, or <code>nopass</code> for no password. Or, omit for no password.</td>
+</tr>
+<tr>
+<td>S</td>
+<td><code>mynetwork</code></td>
+<td>Network SSID. Required. Enclose in double quotes if it is an ASCII name, but could be interpreted as hex (i.e. <code>"ABCD"</code>)</td>
+</tr>
+<tr>
+<td>P</td>
+<td><code>mypass</code></td>
+<td>Password, ignored if T is <code>nopass</code> (in which case it may be omitted). Enclose in double quotes if it is an ASCII name, but could be interpreted as hex (i.e. <code>"ABCD"</code>)</td>
+</tr>
+<tr>
+<td>H</td>
+<td><code>true</code></td>
+<td>Optional. True if the network SSID is hidden. Note this was mistakenly also used to specify phase 2 method in releases up to 4.7.8 / Barcode Scanner 3.4.0. If not a boolean, it will be interpreted as phase 2 method (see below) for backwards-compatibility</td>
+</tr>
+<tr>
+<td>E</td>
+<td><code>TTLS</code></td>
+<td>(WPA2-EAP only) EAP method, like <code>TTLS</code> or <code>PWD</code>
+</td>
+</tr>
+<tr>
+<td>A</td>
+<td><code>anon</code></td>
+<td>(WPA2-EAP only) Anonymous identity</td>
+</tr>
+<tr>
+<td>I</td>
+<td><code>myidentity</code></td>
+<td>(WPA2-EAP only) Identity</td>
+</tr>
+<tr>
+<td>PH2</td>
+<td><code>MSCHAPV2</code></td>
+<td>(WPA2-EAP only) Phase 2 method, like <code>MSCHAPV2</code>
+</td>
+</tr>
+</tbody>
+</table>
 
 ### CHPlay
 ```
